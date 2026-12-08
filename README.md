@@ -25,11 +25,11 @@ El proyecto busca ofrecer una experiencia sencilla, organizada y funcional, poni
 
 ## Tecnologías utilizadas
 
-- Lenguaje de programación: [Añadir lenguaje]
+- Lenguaje de programación: JAVA
 - Entorno de desarrollo: IntelliJ IDEA
 - Control de versiones: Git
 - Repositorio: GitHub
-- Base de datos: [Añadir si corresponde]
+- Base de datos: MySQL
 
 ## Instalación y ejecución
 
@@ -61,17 +61,9 @@ Ejecuta el proyecto desde IntelliJ IDEA utilizando la configuración correspondi
 
 La estructura de carpetas dependerá de la organización final del código fuente.
 
-## Capturas de pantalla
-
-En este apartado se podrán incluir imágenes de la aplicación para mostrar su funcionamiento y su interfaz.
-
-## Objetivo
-
-Este proyecto tiene como finalidad aplicar los conocimientos adquiridos durante el desarrollo de aplicaciones, mejorar las habilidades de programación y trabajar con herramientas de desarrollo y control de versiones.
-
 ## Autora
 
-**Lili Ortega**
+**Liliana Ortega Arteaga**
 
 Proyecto desarrollado como parte de mi aprendizaje y práctica en programación.
 
