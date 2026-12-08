@@ -1,91 +1,84 @@
- Proyecto Pizzería
+# Proyecto Pizzería
 
 <p align="center">
-  <strong>¡Bienvenido a nuestra pizzería!</strong>
+  <strong>Aplicación de gestión de una pizzería</strong>
   <br>
-  Una aplicación diseñada para ofrecer una experiencia cómoda e intuitiva en la gestión y disfrute de una pizzería.
+  Una solución para organizar y gestionar los diferentes procesos de un negocio de restauración.
 </p>
 
- Sobre el proyecto
+---
 
-Proyecto Pizzería es una aplicación desarrollada con el objetivo de gestionar y facilitar diferentes procesos relacionados con una pizzería.
+## Sobre el proyecto
 
-Este proyecto busca ofrecer una experiencia sencilla, organizada y funcional, poniendo en práctica conocimientos de programación, desarrollo de software y diseño de aplicaciones.
+**Proyecto Pizzería** es una aplicación desarrollada con el objetivo de gestionar y facilitar diferentes procesos relacionados con una pizzería.
 
- Características principales
+El proyecto busca ofrecer una experiencia sencilla, organizada y funcional, poniendo en práctica conocimientos de programación, desarrollo de software y diseño de aplicaciones.
 
- Gestión de productos y pizzas.
+## Características principales
 
- Organización de la información del negocio.
+- Gestión de productos y pizzas.
+- Organización de la información del negocio.
+- Gestión de pedidos.
+- Gestión de usuarios y clientes.
+- Interfaz pensada para facilitar la navegación.
+- Organización del código mediante una estructura de proyecto.
 
- Gestión de pedidos.
+## Tecnologías utilizadas
 
- Gestión de usuarios y clientes.
+- Lenguaje de programación: [Añadir lenguaje]
+- Entorno de desarrollo: IntelliJ IDEA
+- Control de versiones: Git
+- Repositorio: GitHub
+- Base de datos: [Añadir si corresponde]
 
- Interfaz pensada para facilitar la navegación.
+## Instalación y ejecución
 
- Organización del código mediante una estructura de proyecto.
+### 1. Clonar el repositorio
 
-Las funcionalidades concretas dependerán de los módulos implementados en la versión actual.
-
- Tecnologías utilizadas
-
-Las tecnologías utilizadas en el desarrollo del proyecto son:
-
-Lenguaje de programación: [Añadir lenguaje]
-
-Entorno de desarrollo: IntelliJ IDEA
-
-Control de versiones: Git
-
-Repositorio: GitHub
-
-Base de datos: [Añadir si corresponde]
-
- Instalación y ejecución
-
-Si quieres descargar y ejecutar el proyecto en tu equipo, sigue estos pasos:
-
-1. Clonar el repositorio
-
+```bash
 git clone https://github.com/liliortegapu-arch/Proyecto_Pizzeria.git
+```
 
-2. Entrar en la carpeta del proyecto
+### 2. Acceder a la carpeta
 
+```bash
 cd Proyecto_Pizzeria
+```
 
-3. Abrir el proyecto
+### 3. Abrir el proyecto
 
 Abre la carpeta desde IntelliJ IDEA.
 
-4. Configurar el proyecto
+### 4. Configurar el proyecto
 
 Comprueba que tienes instaladas las dependencias y herramientas necesarias para ejecutarlo.
 
-5. Ejecutar
+### 5. Ejecutar la aplicación
 
-Ejecuta la aplicación desde IntelliJ IDEA utilizando la configuración correspondiente al proyecto.
+Ejecuta el proyecto desde IntelliJ IDEA utilizando la configuración correspondiente.
 
- Estructura del proyecto
+## Estructura del proyecto
 
 La estructura de carpetas dependerá de la organización final del código fuente.
 
-📸 Capturas de pantalla
+## Capturas de pantalla
 
-Añadir aquí imágenes de la aplicación para mostrar su funcionamiento e interfaz.
+En este apartado se podrán incluir imágenes de la aplicación para mostrar su funcionamiento y su interfaz.
 
- Objetivo
+## Objetivo
 
 Este proyecto tiene como finalidad aplicar los conocimientos adquiridos durante el desarrollo de aplicaciones, mejorar las habilidades de programación y trabajar con herramientas de desarrollo y control de versiones.
 
- Autora
+## Autora
 
-Liliana Ortega Arteaga
+**Lili Ortega**
 
 Proyecto desarrollado como parte de mi aprendizaje y práctica en programación.
 
+---
+
 <p align="center">
-   <strong>Proyecto Pizzería</strong>
+  <strong>Proyecto Pizzería</strong>
   <br>
-  <i>Gracias por visitar este repositorio. ¡Que aproveche!</i>
+  Gracias por visitar este repositorio.
 </p>
