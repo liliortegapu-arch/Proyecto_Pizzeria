@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerClientes" spacing="14.0">
+   <padding><Insets bottom="25.0" left="30.0" right="30.0" top="25.0" /></padding>
+   <children>
+      <Label styleClass="cabecera" text="Listado de Clientes"><font><Font name="Consolas Bold" size="24.0" /></font></Label>
+      <TextField fx:id="txtBuscar" promptText="Buscar cliente..." />
+      <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="colNombre" text="Nombre y apellidos" />
+            <TableColumn fx:id="colUsuario" text="Usuario" />
+            <TableColumn fx:id="colEmail" text="Correo" />
+            <TableColumn fx:id="colEstado" text="Estado" />
+         </columns>
+         <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY" /></columnResizePolicy>
+      </TableView>
+      <HBox alignment="CENTER_RIGHT">
+         <children>
+            <Button fx:id="btnDarDeBaja" mnemonicParsing="false" onAction="#darDeBajaCliente" text="Dar de baja" />
+         </children>
+      </HBox>
+   </children>
+</VBox>

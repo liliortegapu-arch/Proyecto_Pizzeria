@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane prefHeight="600.0" prefWidth="900.0" styleClass="StackPane" stylesheets="@../../../estilo/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerInicio">
+   <children>
+      <BorderPane prefHeight="600.0" prefWidth="900.0">
+         <left>
+            <VBox fx:id="drawer" prefHeight="438.0" prefWidth="231.0" styleClass="menuBox" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="91.0" fitWidth="83.0" pickOnBounds="true" scaleX="1.5" scaleY="1.5">
+                     <image>
+                        <Image url="@../../../Imagen/pizaLogo.png" />
+                     </image>
+                     <VBox.margin>
+                        <Insets left="46.0" />
+                     </VBox.margin></ImageView>
+                  <Button fx:id="btnInicio" mnemonicParsing="false" onAction="#mostrarInicio" text="Inicio">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="btonPizzas" mnemonicParsing="false" onAction="#mostrarPizzas" text="Pizzas">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="btnClientes" mnemonicParsing="false" onAction="#mostrarClientes" text="Clientes">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="btnTopClientes" mnemonicParsing="false" onAction="#mostrarTopClientes" text="Top clientes">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="btnPedidos" mnemonicParsing="false" onAction="#mostrarPedidos" text="Pedidos">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="btnPerfil" mnemonicParsing="false" onAction="#mostrarPerfil" text="Mi perfil">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="btnCerrar" mnemonicParsing="false" onAction="#cerrarSesion" text="Cerrar sesión">
+                     <VBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+         </left>
+         <top>
+            <HBox prefHeight="36.0" prefWidth="900.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Label text="MENÚ">
+                     <HBox.margin>
+                        <Insets bottom="20.0" left="20.0" right="10.0" top="20.0" />
+                     </HBox.margin>
+                  </Label>
+                  <Button mnemonicParsing="false" onAction="#mostrarDrawer" text="=">
+                     <HBox.margin>
+                        <Insets bottom="20.0" left="1.0" right="10.0" top="14.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+         </top>
+         <center>
+            <StackPane fx:id="contenedorContenido" onMouseClicked="#cerrarDrawer" BorderPane.alignment="CENTER" />
+         </center></BorderPane>
+   </children>
+</StackPane>

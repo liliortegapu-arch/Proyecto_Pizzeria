@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerTopClientes" spacing="14.0">
+   <padding><Insets bottom="25.0" left="30.0" right="30.0" top="25.0" /></padding>
+   <children>
+      <Label styleClass="cabecera" text="Clientes que más compran"><font><Font name="Consolas Bold" size="24.0" /></font></Label>
+      <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="colPosicion" prefWidth="100.0" text="Posición" />
+            <TableColumn fx:id="colNombre" prefWidth="300.0" text="Cliente" />
+            <TableColumn fx:id="colTotal" prefWidth="200.0" text="Pizzas compradas" />
+         </columns>
+         <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY" /></columnResizePolicy>
+      </TableView>
+   </children>
+</VBox>

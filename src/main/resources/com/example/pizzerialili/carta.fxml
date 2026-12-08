@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerCarta" spacing="14.0">
+   <padding><Insets bottom="25.0" left="30.0" right="30.0" top="25.0" /></padding>
+   <children>
+      <Label styleClass="cabecera" text="Nuestra Carta"><font><Font name="Consolas Bold" size="24.0" /></font></Label>
+      <ScrollPane fitToWidth="true" styleClass="scroll-carta" VBox.vgrow="ALWAYS">
+         <content>
+            <FlowPane fx:id="panelPizzas" hgap="16.0" vgap="16.0" />
+         </content>
+      </ScrollPane>
+   </children>
+</VBox>

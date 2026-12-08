@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerPerfil" spacing="12.0">
+   <padding><Insets bottom="25.0" left="30.0" right="30.0" top="25.0" /></padding>
+   <children>
+      <Label styleClass="cabecera" text="Mi perfil"><font><Font name="Consolas Bold" size="24.0" /></font></Label>
+      <VBox maxWidth="420.0" spacing="10.0">
+         <children>
+            <Label text="Nombre y apellidos" />
+            <TextField fx:id="txtNombre" />
+            <Label text="Nombre de usuario" />
+            <TextField fx:id="txtUsuario" />
+            <Label text="Correo electrónico" />
+            <TextField fx:id="txtEmail" />
+            <Label text="Contraseña" />
+            <PasswordField fx:id="txtPassword" promptText="Déjala vacía para mantener la actual" />
+            <Button fx:id="btnGuardar" mnemonicParsing="false" onAction="#guardarCambios" text="Guardar cambios" />
+         </children>
+      </VBox>
+   </children>
+</VBox>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane styleClass="anchor-pane" stylesheets="@../../../estilo/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerLogin">
+   <children>
+      <HBox prefHeight="500.0" prefWidth="650.0">
+
+
+          <ImageView fitHeight="501.0" fitWidth="340.0" pickOnBounds="true" preserveRatio="false">
+              <image>
+                  <Image url="@../../../Imagen/PizzaInicio.png" />
+              </image>
+          </ImageView>
+      
+          <!--FORMULARIO-->
+          <VBox alignment="CENTER" prefHeight="500.0" prefWidth="374.0" spacing="20.0">
+      
+              <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+              </padding>
+            <Label layoutX="115.0" layoutY="298.0" prefHeight="31.0" prefWidth="211.0" styleClass="cabecera" text="Iniciar Sesión">
+               <font>
+                  <Font name="Consolas Bold" size="26.0" />
+               </font>
+            </Label>
+      
+              <TextField fx:id="txtUsuario" maxWidth="220.0" onAction="#botonEntrar" promptText="Usuario" />
+      
+              <PasswordField fx:id="txtContrasenia" maxWidth="220.0" onAction="#botonEntrar" promptText="Contraseña" />
+      
+              <Button maxWidth="220.0" onAction="#botonEntrar" text="Entrar" />
+      
+              <Label text="¿No tienes cuenta?" />
+      
+              <Button onAction="#botonRegistrarse" text="Registrarse" />
+      
+          </VBox>
+      
+      </HBox>
+   </children>
+</AnchorPane>

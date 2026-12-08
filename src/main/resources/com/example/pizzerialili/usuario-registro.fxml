@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="650.0" styleClass="anchor-pane" stylesheets="@../../../estilo/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerRegistro">
+   <children>
+      <HBox alignment="CENTER" prefHeight="500.0" prefWidth="650.0">
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="330.0">
+               <children>
+                  <HBox prefHeight="88.0" prefWidth="313.0">
+                     <children>
+                        <VBox prefHeight="86.0" prefWidth="64.0">
+                           <HBox.margin>
+                              <Insets left="20.0" top="10.0" />
+                           </HBox.margin>
+                           <children>
+                              <ImageView fitHeight="58.0" fitWidth="57.0" pickOnBounds="true" preserveRatio="true" scaleX="2.0" scaleY="2.0">
+                                 <image>
+                                    <Image url="@../../../Imagen/pizaLogo.png" />
+                                 </image>
+                              </ImageView>
+                           </children></VBox>
+                        <VBox layoutX="10.0" layoutY="10.0" prefHeight="76.0" prefWidth="181.0">
+                           <children>
+                              <Label styleClass="cabecera" text="Registro">
+                                 <font>
+                                    <Font name="Consolas Bold" size="22.0" />
+                                 </font>
+                              </Label>
+                              <Label text="Crea tu cuenta de cliente" />
+                           </children>
+                           <opaqueInsets>
+                              <Insets />
+                           </opaqueInsets>
+                           <HBox.margin>
+                              <Insets left="20.0" top="13.0" />
+                           </HBox.margin>
+                        </VBox>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox>
+                     <VBox.margin>
+                        <Insets left="30.0" right="30.0" top="20.0" />
+                     </VBox.margin>
+                     <children>
+                        <Button fx:id="iconoNomApe" mnemonicParsing="false" styleClass="botonIcono" stylesheets="@../../../estilo/estilos.css">
+                           <opaqueInsets>
+                              <Insets />
+                           </opaqueInsets>
+                           <HBox.margin>
+                              <Insets right="20.0" />
+                           </HBox.margin></Button>
+                        <TextField fx:id="txtNombre" prefColumnCount="20" promptText="Nombre y Apellidos" />
+                     </children>
+                  </HBox>
+                  <HBox>
+                     <VBox.margin>
+                        <Insets left="30.0" right="30.0" top="20.0" />
+                     </VBox.margin>
+                     <children>
+                        <Button fx:id="iconoUsuario" mnemonicParsing="false" prefWidth="20.0" styleClass="botonIcono">
+                           <HBox.margin>
+                              <Insets right="20.0" />
+                           </HBox.margin></Button>
+                        <TextField fx:id="txtUsuario" prefColumnCount="20" promptText="Usuario" />
+                     </children>
+                  </HBox>
+                  <HBox>
+                     <VBox.margin>
+                        <Insets left="30.0" right="30.0" top="20.0" />
+                     </VBox.margin>
+                     <children>
+                        <Button fx:id="iconoCorreo" mnemonicParsing="false" prefWidth="20.0" styleClass="botonIcono">
+                           <HBox.margin>
+                              <Insets right="20.0" />
+                           </HBox.margin></Button>
+                        <TextField fx:id="txtCorreo" prefColumnCount="20" promptText="Correo electrónico" />
+                     </children>
+                  </HBox>
+                  <HBox>
+                     <VBox.margin>
+                        <Insets left="30.0" right="30.0" top="20.0" />
+                     </VBox.margin>
+                     <children>
+                        <Button fx:id="iconoContrasenia" mnemonicParsing="false" prefWidth="20.0" styleClass="botonIcono">
+                           <HBox.margin>
+                              <Insets right="20.0" />
+                           </HBox.margin></Button>
+                        <PasswordField fx:id="txtContrasenia" prefColumnCount="20" promptText="Contraseña" />
+                     </children>
+                  </HBox>
+                  <HBox>
+                     <VBox.margin>
+                        <Insets left="30.0" right="30.0" top="20.0" />
+                     </VBox.margin>
+                     <children>
+                        <Button fx:id="iconoConValidar" mnemonicParsing="false" prefWidth="20.0" styleClass="botonIcono">
+                           <HBox.margin>
+                              <Insets right="20.0" />
+                           </HBox.margin></Button>
+                        <PasswordField fx:id="txtConfirmar" prefColumnCount="20" promptText="Confirmar contraseña" onAction="#botonRegistrarse" />
+                     </children>
+                  </HBox>
+                  <Button contentDisplay="CENTER" mnemonicParsing="false" onAction="#botonRegistrarse" prefWidth="200.0" text="Registrarse">
+                     <VBox.margin>
+                        <Insets bottom="20.0" top="20.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#botonVolver" prefWidth="200.0" text="Volver al Login">
+                     <VBox.margin>
+                        <Insets bottom="20.0" />
+                     </VBox.margin>
+                  </Button>
+               </children></VBox>
+            <VBox layoutX="10.0" layoutY="10.0" prefHeight="500.0" prefWidth="346.0">
+               <children>
+                  <ImageView fitHeight="499.0" fitWidth="337.0" pickOnBounds="true" smooth="false">
+                     <image>
+                        <Image url="@../../../Imagen/imagenRegistro.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children></HBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,156 @@
+
+.anchor-pane {
+    -fx-background-color: #fff4e3;
+    -fx-font-family: "Arial";
+}
+.cabecera{
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold
+}
+
+.StackPane {
+    -fx-background-color: #fff4e3;
+    -fx-font-family: "Arial";
+}
+
+.menuBox{
+    -fx-background-color: #98866d;
+}
+
+
+.button {
+    -fx-background-color: #a71919;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-background-radius: 8px;
+}
+
+
+.button:hover {
+    -fx-background-color: #7d1111;
+}
+
+.button:armed {
+    -fx-background-color: black;
+}
+
+.botonIcono {
+    -fx-background-color: transparent;
+    -fx-text-fill: #800000;
+    -fx-font-size: 15px;
+    -fx-cursor: default;
+    -fx-background-radius: 8px;
+}
+
+.button:hover {
+    -fx-background-color: #7d1111;
+}
+
+.button:armed {
+    -fx-background-color: black;
+}
+
+.botonIcono:hover {
+    -fx-background-color: transparent;
+}
+
+.botonIcono:armed {
+    -fx-background-color: transparent;
+}
+
+
+/* ===== Nuevas pantallas (misma paleta) ===== */
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
+
+.valor {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #800000;
+}
+
+.tarjeta-pizza {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 14px;
+    -fx-pref-width: 210px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
+
+.tarjeta-nombre {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.tarjeta-precio {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #800000;
+}
+
+.scroll-carta {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-carta > .viewport {
+    -fx-background-color: transparent;
+}
+
+.table-view {
+    -fx-font-family: "Arial";
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #98866d;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #f0b8b8;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: black;
+}
+
+.estado-pendiente {
+    -fx-text-fill: #c25b00;
+    -fx-font-weight: bold;
+}
+
+.estado-proceso {
+    -fx-text-fill: #1c5fb8;
+    -fx-font-weight: bold;
+}
+
+.estado-recoger {
+    -fx-text-fill: #2a8a3a;
+    -fx-font-weight: bold;
+}
+
+/* Ajustes sencillos para que las pantallas tengan un aspecto mas agradable */
+.label {
+    -fx-text-fill: #402b22;
+}
+.text-field, .password-field {
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-border-color: #d7bda0;
+    -fx-padding: 9px;
+}
+.menuBox {
+    -fx-background-color: #7b5b43;
+}
+.menuBox .button {
+    -fx-pref-width: 150px;
+}

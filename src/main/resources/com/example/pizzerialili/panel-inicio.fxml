@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerPanelInicio" spacing="20.0">
+   <padding><Insets bottom="25.0" left="30.0" right="30.0" top="25.0" /></padding>
+   <children>
+      <VBox spacing="2.0">
+         <children>
+            <Label styleClass="cabecera" text="Bienvenido, Propietario"><font><Font name="Consolas Bold" size="26.0" /></font></Label>
+            <Label text="Gestiona tu pizzería desde aquí" />
+         </children>
+      </VBox>
+      <HBox spacing="16.0">
+         <children>
+            <VBox alignment="CENTER" spacing="6.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="iconoPizzas" />
+                  <Label fx:id="lblPizzas" styleClass="valor" text="0" />
+                  <Label text="Pizzas" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="6.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="iconoClientes" />
+                  <Label fx:id="lblClientes" styleClass="valor" text="0" />
+                  <Label text="Clientes" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="6.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="iconoPedidos" />
+                  <Label fx:id="lblPedidos" styleClass="valor" text="0" />
+                  <Label text="Pedidos" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="6.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="iconoDinero" />
+                  <Label fx:id="lblDinero" styleClass="valor" text="0,00 €" />
+                  <Label text="Disponible" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" VBox.vgrow="ALWAYS">
+         <children>
+            <ImageView fitHeight="260.0" fitWidth="260.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../Imagen/pizaLogo.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+   </children>
+</VBox>

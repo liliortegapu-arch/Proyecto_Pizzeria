@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox prefWidth="420.0" spacing="10.0" styleClass="StackPane" stylesheets="@../../../estilo/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzerialili.ControllerPizzaFormulario">
+   <padding><Insets bottom="25.0" left="30.0" right="30.0" top="25.0" /></padding>
+   <children>
+      <Label fx:id="lblTitulo" styleClass="cabecera" text="Nueva pizza"><font><Font name="Consolas Bold" size="22.0" /></font></Label>
+      <Label text="Nombre" />
+      <TextField fx:id="txtNombre" promptText="Nombre de la pizza" />
+      <Label text="Descripción" />
+      <TextField fx:id="txtDescripcion" promptText="Ingredientes, descripción..." />
+      <Label text="Precio (€)" />
+      <TextField fx:id="txtPrecio" promptText="9.00" />
+      <Label text="Imagen" />
+      <ChoiceBox fx:id="cmbImagen" prefWidth="250.0" />
+      <ImageView fx:id="imgPizza" fitHeight="90.0" fitWidth="120.0" preserveRatio="true" />
+      <Label text="Las imágenes están guardadas dentro del proyecto." />
+      <CheckBox fx:id="chkDisponible" mnemonicParsing="false" text="Disponible en la carta" />
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <padding><Insets top="10.0" /></padding>
+         <children>
+            <Button mnemonicParsing="false" onAction="#cancelar" text="Cancelar" />
+            <Button mnemonicParsing="false" onAction="#guardar" text="Guardar" />
+         </children>
+      </HBox>
+   </children>
+</VBox>
